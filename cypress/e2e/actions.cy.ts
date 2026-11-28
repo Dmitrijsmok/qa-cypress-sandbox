@@ -1,7 +1,7 @@
 describe('Cypress demo site: Actions page', () => {
   it('the page opens with the heading Actions', () => {
     cy.visit('/commands/actions');
-    cy.contains('h1', 'Actions');
+    cy.contains('h1', 'Actionz');
   });
 
   it('typing an email shows the same text in the field', () => {
