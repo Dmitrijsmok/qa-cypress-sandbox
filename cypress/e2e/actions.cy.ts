@@ -13,4 +13,13 @@ describe('Cypress demo site: Actions page', () => {
     cy.visit('/commands/actions');
     cy.get('.action-email').type('test@example.com').clear().should('have.value', '');
   });
+
+  it('a disabled checkbox cannot be checked', () => {
+    cy.visit('/commands/actions');
+    cy.get('input[type="checkbox"][disabled]:not(:checked)')
+      .should('be.disabled')
+      // click({ force: true }) skips the disabled check and toggles the box; the browser's own click() does not.
+      .then(($checkbox) => $checkbox[0].click())
+      .should('not.be.checked');
+  });
 });
