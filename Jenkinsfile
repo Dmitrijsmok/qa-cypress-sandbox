@@ -5,7 +5,8 @@ pipeline {
     stage('Test')    { steps { sh 'xvfb-run -a bash run-tests.sh' } }
   }
   post {
-    always  { echo 'post always' }
+    always  { echo 'post always'
+      junit allowEmptyResults: true, testResults: 'results/*.xml' }
     success { echo 'post success' }
     failure { echo 'post failure' }
   }
