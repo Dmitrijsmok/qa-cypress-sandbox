@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "cypress run"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Cypress + TypeScript UI tests run in a Jenkins pipeline inside Docker, with JUnit reporting",
   "devDependencies": {
     "cypress": "^16.4.0",
     "typescript": "^7.0.2"
