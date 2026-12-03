@@ -10,7 +10,13 @@
   "license": "ISC",
   "description": "Cypress + TypeScript UI tests run in a Jenkins pipeline inside Docker, with JUnit reporting",
   "devDependencies": {
+    "cypress-cucumber-preprocessor": {
+     "stepDefinitions": ["cypress/support/step_definitions/**/*.ts"]
+    },
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
     "cypress": "^16.4.0",
+    "esbuild": "^0.28.2",
     "typescript": "^7.0.2"
   }
 }
